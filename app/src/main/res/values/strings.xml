@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Калькулятор площади треугольника</string>
+    <string name="header">Расчет площади треугольника</string>
+    <string name="formula">S = ½ × a × b × sin(α)</string>
+    <string name="side1_label">Длина стороны a</string>
+    <string name="side2_label">Длина стороны b</string>
+    <string name="angle_label">Угол α между сторонами</string>
+    <string name="calculate_button">Рассчитать площадь</string>
+    <string name="result_hint">Результат появится здесь</string>
+    <string name="error_empty_field_side1">Введите длину стороны a</string>
+    <string name="error_empty_field_side2">Введите длину стороны b</string>
+    <string name="error_empty_field_angle">Введите угол между сторонами</string>
+    <string name="error_negative_side">Длина стороны должна быть положительной</string>
+    <string name="error_invalid_angle">Угол должен быть от 1 до 179 градусов</string>
+    <string name="result_label">Площадь треугольника:</string>
+    <string name="units">кв.ед.</string>
+</resources>
